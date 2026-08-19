@@ -64,7 +64,7 @@ const Login = () => {
         </form>
 
         <p className="text-slate/60 text-xs font-mono mt-6">
-          Use the ADMIN_EMAIL / ADMIN_PASSWORD you set in backend/.env
+          If you are not bigaboinnocent don't even bother. 😊😊 try me!
         </p>
       </div>
     </div>
